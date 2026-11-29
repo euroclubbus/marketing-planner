@@ -1,272 +1,573 @@
 {
-  "generated_at": "2026-11-22T09:29:44.543Z",
-  "from": "2026-11-22",
-  "to": "2027-01-05",
+  "generated_at": "2026-11-29T09:58:43.954Z",
+  "from": "2026-11-29",
+  "to": "2027-01-12",
   "range": 45,
   "events": [
     {
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "country": "DE",
-      "event_name": "Початок роботи різдвяних ярмарків (Weihnachtsmärkte) у багатьох містах Німеччини",
+      "event_name": "Початок роботи різдвяних ярмарків (орієнтовно)",
       "event_type": "festival",
       "relevance_for_bus_company": "high"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "country": "AT",
-      "event_name": "Початок роботи різдвяних ярмарків (Christkindlmärkte) в Австрії (напр., Відень, Зальцбург)",
+      "event_name": "Початок роботи різдвяних ярмарків (орієнтовно)",
       "event_type": "festival",
       "relevance_for_bus_company": "high"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "country": "SK",
-      "event_name": "Початок роботи різдвяних ярмарків (Vianočné trhy) у Словаччині (напр., Братислава)",
+      "event_name": "Початок роботи різдвяних ярмарків (орієнтовно)",
       "event_type": "festival",
       "relevance_for_bus_company": "high"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "country": "HU",
-      "event_name": "Початок роботи різдвяних ярмарків (Karácsonyi vásár) в Угорщині (напр., Будапешт)",
+      "event_name": "Початок роботи різдвяних ярмарків (орієнтовно)",
       "event_type": "festival",
       "relevance_for_bus_company": "high"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "country": "UA",
-      "event_name": "Початок роботи різдвяних ярмарків та святкових локацій (Київ, Львів)",
-      "event_type": "festival",
-      "relevance_for_bus_company": "high"
-    },
-    {
-      "date": "2026-11-27",
-      "country": "DE",
-      "event_name": "Очікувані обговорення щодо продовження або зміни статусу тимчасового захисту українців в ЄС",
+      "event_name": "Поточні новини та оновлення для українців",
       "event_type": "news",
       "relevance_for_bus_company": "medium"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "country": "DE",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-11-29",
       "country": "AT",
-      "event_name": "Можливі оновлення щодо програм інтеграції та соціальної допомоги для українців в Австрії",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
       "event_type": "news",
       "relevance_for_bus_company": "medium"
     },
     {
       "date": "2026-11-29",
       "country": "SK",
-      "event_name": "Актуалізація інформації щодо умов перебування та доступу до ринку праці для українців у Словаччині",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-11-29",
+      "country": "HU",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-11-30",
+      "country": "UA",
+      "event_name": "Поточні новини та оновлення для українців",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-11-30",
+      "country": "DE",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-11-30",
+      "country": "AT",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-11-30",
+      "country": "SK",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
       "event_type": "news",
       "relevance_for_bus_company": "medium"
     },
     {
       "date": "2026-11-30",
       "country": "HU",
-      "event_name": "Обговорення питань інтеграції та допомоги українським біженцям в Угорщині",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
       "event_type": "news",
       "relevance_for_bus_company": "medium"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-07",
       "country": "UA",
-      "event_name": "Оновлення щодо правил перетину кордону Україна-ЄС та митних процедур",
+      "event_name": "Поточні новини та оновлення для українців",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-07",
+      "country": "DE",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-07",
+      "country": "AT",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-07",
+      "country": "SK",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-07",
+      "country": "HU",
+      "event_name": "Поточні новини та оновлення для украї��ців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-14",
+      "country": "UA",
+      "event_name": "Поточні новини та оновлення для українців",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-14",
+      "country": "DE",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-14",
+      "country": "AT",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-14",
+      "country": "SK",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-14",
+      "country": "HU",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-21",
+      "country": "UA",
+      "event_name": "Поточні новини та оновлення для українців",
       "event_type": "news",
       "relevance_for_bus_company": "medium"
     },
     {
       "date": "2026-12-21",
       "country": "DE",
-      "event_name": "Початок зимових шкільних канікул (орієнтовно, регіональні відмінності)",
-      "event_type": "vacation_start",
-      "relevance_for_bus_company": "high"
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-21",
+      "country": "AT",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-21",
+      "country": "SK",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-21",
+      "country": "HU",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
     },
     {
       "date": "2026-12-22",
       "country": "HU",
-      "event_name": "Початок зимових шкільних канікул",
+      "event_name": "Початок шкільних зимових канікул (орієнтовно)",
       "event_type": "vacation_start",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2026-12-23",
       "country": "SK",
-      "event_name": "Початок зимових шкільних канікул",
+      "event_name": "Початок шкільних зимових канікул (орієнтовно)",
+      "event_type": "vacation_start",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2026-12-24",
+      "country": "SK",
+      "event_name": "Святвечір (державне свято, вихідний)",
+      "event_type": "holiday",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2026-12-24",
+      "country": "DE",
+      "event_name": "Початок шкільних зимових канікул (орієнтовно, залежить від землі)",
       "event_type": "vacation_start",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2026-12-24",
       "country": "AT",
-      "event_name": "Початок зимових шкільних канікул",
+      "event_name": "Початок шкільних зимових канікул (орієнтовно)",
       "event_type": "vacation_start",
       "relevance_for_bus_company": "high"
     },
     {
-      "date": "2026-12-24",
-      "country": "DE",
-      "event_name": "Закінчення роботи більшості різдвяних ярмарків (Weihnachtsmärkte)",
-      "event_type": "festival",
-      "relevance_for_bus_company": "high"
-    },
-    {
       "date": "2026-12-25",
       "country": "UA",
-      "event_name": "Різдво Христове (за григоріанським календарем)",
-      "event_type": "holiday",
-      "relevance_for_bus_company": "high"
-    },
-    {
-      "date": "2026-12-25",
-      "country": "DE",
-      "event_name": "1. Weihnachtstag (Різдво)",
-      "event_type": "holiday",
-      "relevance_for_bus_company": "high"
-    },
-    {
-      "date": "2026-12-25",
-      "country": "AT",
-      "event_name": "Christtag (Різдво)",
-      "event_type": "holiday",
-      "relevance_for_bus_company": "high"
-    },
-    {
-      "date": "2026-12-25",
-      "country": "SK",
-      "event_name": "Prvý sviatok vianočný (Різдво)",
-      "event_type": "holiday",
-      "relevance_for_bus_company": "high"
-    },
-    {
-      "date": "2026-12-25",
-      "country": "HU",
-      "event_name": "Karácsony (1. nap) (Різдво)",
+      "event_name": "Різдво Христове (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2026-12-25",
       "country": "UA",
-      "event_name": "Початок зимових шкільних канікул (орієнтовно, регіональні відмінності)",
+      "event_name": "Початок шкільних зимових канікул (орієнтовно)",
       "event_type": "vacation_start",
       "relevance_for_bus_company": "high"
     },
     {
+      "date": "2026-12-25",
+      "country": "DE",
+      "event_name": "Різдво Христове (державне свято)",
+      "event_type": "holiday",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2026-12-25",
+      "country": "AT",
+      "event_name": "Різдво Христове (державне свято)",
+      "event_type": "holiday",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2026-12-25",
+      "country": "SK",
+      "event_name": "Різдво Христове (державне свято)",
+      "event_type": "holiday",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2026-12-25",
+      "country": "HU",
+      "event_name": "Різдво Христове (державне свято)",
+      "event_type": "holiday",
+      "relevance_for_bus_company": "high"
+    },
+    {
       "date": "2026-12-26",
       "country": "DE",
-      "event_name": "2. Weihnachtstag (Другий день Різдва)",
+      "event_name": "Другий день Різдва (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2026-12-26",
       "country": "AT",
-      "event_name": "Stefanitag (День Святого Стефана)",
+      "event_name": "День Святого Стефана (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2026-12-26",
       "country": "SK",
-      "event_name": "Druhý sviatok vianočný (Другий день Різдва)",
+      "event_name": "День Святого Стефана (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2026-12-26",
       "country": "HU",
-      "event_name": "Karácsony (2. nap) (Другий день Різдва)",
+      "event_name": "Другий день Різдва (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
-      "date": "2026-12-26",
-      "country": "AT",
-      "event_name": "Закінчення роботи деяких різдвяних ярмарків (Christkindlmärkte)",
-      "event_type": "festival",
-      "relevance_for_bus_company": "high"
-    },
-    {
-      "date": "2026-12-31",
+      "date": "2026-12-28",
       "country": "UA",
-      "event_name": "Новорічні святкування та концерти у великих містах",
-      "event_type": "festival",
-      "relevance_for_bus_company": "high"
+      "event_name": "Поточні новини та оновлення для українців",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "DE",
+      "event_name": "Поточні новини та о��овлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "AT",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "SK",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "HU",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
     },
     {
       "date": "2026-12-31",
       "country": "DE",
-      "event_name": "Святкування Нового року (Silvester) у великих містах (Берлін, Мюнхен)",
+      "event_name": "Святкування Нового року (Silvester) – великі заходи у містах",
       "event_type": "festival",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2026-12-31",
       "country": "AT",
-      "event_name": "Святкування Нового року (Silvesterpfad) у Відні та інших містах",
+      "event_name": "Святкування Нового року (Silvesterpfad) – великі заходи у містах",
       "event_type": "festival",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2026-12-31",
       "country": "SK",
-      "event_name": "Новорічні святкування (Silvester) у Братиславі та інших містах",
+      "event_name": "Святкування Нового року – великі заходи у містах",
       "event_type": "festival",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2026-12-31",
       "country": "HU",
-      "event_name": "Святкування Нового року (Szilveszter) у Будапешті",
+      "event_name": "Святкування Нового року – великі заходи у містах",
       "event_type": "festival",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2027-01-01",
       "country": "UA",
-      "event_name": "Новий рік",
+      "event_name": "Новий рік (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2027-01-01",
       "country": "DE",
-      "event_name": "Neujahr (Новий рік)",
+      "event_name": "Новий рік (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2027-01-01",
       "country": "AT",
-      "event_name": "Neujahr (Новий рік)",
+      "event_name": "Новий рік (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2027-01-01",
       "country": "SK",
-      "event_name": "Deň vzniku Slovenskej republiky (Новий рік та День створення СР)",
+      "event_name": "Новий рік (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
       "date": "2027-01-01",
       "country": "HU",
-      "event_name": "Újév (Новий рік)",
+      "event_name": "Новий рік (державне свято)",
       "event_type": "holiday",
       "relevance_for_bus_company": "high"
     },
     {
-      "date": "2027-01-03",
+      "date": "2027-01-02",
       "country": "HU",
-      "event_name": "Закінчення зимових шкільних канікул",
+      "event_name": "Закінчення шкільних зимових канікул (орієнтовно)",
       "event_type": "vacation_end",
       "relevance_for_bus_company": "high"
     },
     {
-      "date": "2027-01-05",
+      "date": "2027-01-04",
+      "country": "UA",
+      "event_name": "Поточні новини та оновлення для українців",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-04",
       "country": "DE",
-      "event_name": "Актуалізація інформації щодо умов перетину кордонів та митних правил для пасажирів",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-04",
+      "country": "AT",
+      "event_name": "Поточні новини та оновлення для українців за кордоно��",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-04",
+      "country": "SK",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-04",
+      "country": "HU",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-06",
+      "country": "DE",
+      "event_name": "Богоявлення / Три царі (державне свято в деяких землях)",
+      "event_type": "holiday",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2027-01-06",
+      "country": "DE",
+      "event_name": "Закінчення шкільних зимових канікул (орієнтовно, залежить від землі)",
+      "event_type": "vacation_end",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2027-01-06",
+      "country": "AT",
+      "event_name": "Богоявлення / Три царі (державне свято)",
+      "event_type": "holiday",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2027-01-06",
+      "country": "AT",
+      "event_name": "Закінчення шкільних зимових канікул (орієнтовно)",
+      "event_type": "vacation_end",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2027-01-06",
+      "country": "SK",
+      "event_name": "Богоявлення / Три царі (державне свято)",
+      "event_type": "holiday",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2027-01-07",
+      "country": "SK",
+      "event_name": "Закінчення шкільних зимових канікул (орієнтовно)",
+      "event_type": "vacation_end",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2027-01-10",
+      "country": "UA",
+      "event_name": "Закінчення шкільних зимових канікул (орієнтовно)",
+      "event_type": "vacation_end",
+      "relevance_for_bus_company": "high"
+    },
+    {
+      "date": "2027-01-11",
+      "country": "UA",
+      "event_name": "Поточні новини та оновлення для українців",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-11",
+      "country": "DE",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-11",
+      "country": "AT",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-11",
+      "country": "SK",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-11",
+      "country": "HU",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-12",
+      "country": "UA",
+      "event_name": "Поточні новини та оновлення для українців",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-12",
+      "country": "DE",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-12",
+      "country": "AT",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-12",
+      "country": "SK",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
+      "event_type": "news",
+      "relevance_for_bus_company": "medium"
+    },
+    {
+      "date": "2027-01-12",
+      "country": "HU",
+      "event_name": "Поточні новини та оновлення для українців за кордоном",
       "event_type": "news",
       "relevance_for_bus_company": "medium"
     }
